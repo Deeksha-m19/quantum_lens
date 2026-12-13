@@ -1,0 +1,8 @@
+const shared=[
+['D01','TrustRoot CA','Certificate authority',18,4,0.35,0.83,0.90,95,4],
+['D02','CloudGrid','Cloud infrastructure',12,3,0.56,0.80,0.83,60,5],
+['D03','CryptoCore','Cryptographic library',15,4,0.48,0.62,0.70,170,3],
+['D04','KeyVault Services','Key management',20,5,0.30,0.70,0.85,130,5]];
+const names=['MedArchive','PayLink','FinLedger','HealthSync','IdentityBridge','DataTransit','SecureMail','CoreBank','PolicyStore','RetailConnect','TeleNet','DevStack','LogiFlow','StorageEdge','AssetTrack','DocuGuard','InsightLabs','PacketWorks','HRCloud','BillingPro','SignTrust','RiskIntel','InsureNet','RecordFlow','AuditPlus','VaultWare','NeoCompute','StreamLink','MarketOps','CreditBridge','CarePortal','SoftWorks','GridNet','OfficeSuite','BioStore','RapidPay','TradeSync','FleetCloud','ClearData','AccessPoint','MediaVault','SmartForms','BlueConnect','ArchiveHub','OpsDesk','DataSphere','EdgeSync','ClaimsLink','MetroHost','AppFabric','DocuLink','StoreNet','SecureOps','FlowCore','CertBase','DataBridge'];
+function seed(){return [...shared.map(a=>({id:a[0],name:a[1],sector:a[2],life:a[3],migration:a[4],ready:a[5],coverage:a[6],strength:a[7],age:a[8],effort:a[9],deps:[],source:'Synthetic assessment'})),...names.map((name,i)=>({id:'S'+String(i+1).padStart(2,'0'),name,sector:['Healthcare','Banking','Enterprise','Healthcare','IT services','Telecom'][i%6],life:i<6?[30,10,25,28,12,18][i]:2+(i*7)%27,migration:1+(i*3)%6,ready:(18+(i*19)%70)/100,coverage:(35+(i*13)%65)/100,strength:(55+(i*11)%45)/100,age:15+(i*37)%300,effort:2+i%5,deps:[{id:'D0'+(i<5?1:1+i%4),weight:.55,inferred:i%3===0},...(i%4===0?[{id:'D0'+(2+(i%3)),weight:.32,inferred:true}]:[])],source:'Synthetic assessment'}))]}
+if(typeof module!=='undefined')module.exports=seed;

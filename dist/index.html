@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QuantumLens • Network simulator</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong><svg width="39" height="39" viewBox="-21 -21 42 42" fill="none" stroke="#57e7f2" stroke-width="2"><ellipse rx="18" ry="8" transform="rotate(-42)"/><ellipse rx="18" ry="8" transform="rotate(42)"/><circle r="4" fill="#57e7f2"/></svg>QuantumLens</strong><nav id="nav"></nav><button onclick="resetAll()">↺　Reset</button><button onclick="report()">Board report</button></header>
+<main><div class="heading"><div><small>MERIDIAN BANK　 /　 QUANTUM READINESS</small><h1 id="title"></h1></div><span class="tag">Synthetic data · 60 entities</span></div>
+<div id="summary"></div><div id="view"></div>
+<section id="clock"><div><small>Q-DAY SCENARIO</small><h2 id="year"></h2></div><label>Time until Q-day <output id="time"></output><input id="h" type="range" min="4" max="35" value="12"></label><label>Uncertainty <output id="range"></output><input id="u" type="range" min="1" max="11" value="5"></label><button onclick="go(2)">Compare records</button></section>
+<footer>Illustrative model · Session-only changes · No live assessments</footer></main>
+<dialog id="dialog"></dialog><div id="paper"></div>
+<script src="data.js"></script><script src="engine.js"></script><script src="network.js"></script><script src="app.js"></script></body></html>
